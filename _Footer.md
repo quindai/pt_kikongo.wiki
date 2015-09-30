@@ -1,0 +1,1 @@
+2015&copy; Randy Quindai
