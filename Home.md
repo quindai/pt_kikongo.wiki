@@ -1,4 +1,4 @@
-# Bem vindo ao wiki do dicionário português-kikongo
+# Dicionário Português-Kikongo
 
 ***
 Um pouco sobre a história kikongo...
