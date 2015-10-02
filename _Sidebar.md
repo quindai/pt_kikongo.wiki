@@ -1,2 +1,0 @@
-Um pouco sobre a história [kikongo](https://ia802300.us.archive.org/34/items/gramticadaln00tavauoft/gramticadaln00tavauoft.pdf) (`por favor não deixe de ler`).<br/>
-Ao selecionar qualquer letra, você poderá encontrar a palavra que procura simplesmente digitando na caixa de texto `Search this file...`
