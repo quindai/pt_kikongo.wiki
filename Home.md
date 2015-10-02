@@ -1,7 +1,7 @@
 # Dicionário Português-Kikongo
 
 ***
-Um pouco sobre a história kikongo...
+Um pouco sobre a história [kikongo](https://ia802300.us.archive.org/34/items/gramticadaln00tavauoft/gramticadaln00tavauoft.pdf) `por favor não deixe de ler`.
 * [A](https://github.com/quindai/pt_kikongo/blob/master/A.csv)
 * [B](https://github.com/quindai/pt_kikongo/blob/master/B.csv)
 * [C](https://github.com/quindai/pt_kikongo/blob/master/C.csv)
