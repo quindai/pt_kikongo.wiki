@@ -2,7 +2,8 @@
 
 ***
 Um pouco sobre a história [kikongo](https://ia802300.us.archive.org/34/items/gramticadaln00tavauoft/gramticadaln00tavauoft.pdf) (`por favor não deixe de ler`).<br/>
-Ao selecionar qualquer letra, você poderá encontrar a palavra que procura simplesmente digitando na caixa de texto `Search this file...`
+Ao selecionar qualquer letra, você poderá encontrar a palavra que procura simplesmente digitando na caixa de texto `Search this file...`<br/>
+****Nota: Mais palavras estão a ser adicionadas, não deixe de consultar, quanto mais maduro esse projeto se tornar mais melhorias e palavras estarão disponíveis para você.
 * [A](https://github.com/quindai/pt_kikongo/blob/master/A.csv)
 * [B](https://github.com/quindai/pt_kikongo/blob/master/B.csv)
 * [C](https://github.com/quindai/pt_kikongo/blob/master/C.csv)
