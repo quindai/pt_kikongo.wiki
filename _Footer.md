@@ -1,1 +1,1 @@
-&copy; 2015 Randy Quindai
+2015&copy; Randy Quindai
